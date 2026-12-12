@@ -81,6 +81,10 @@ und die aber ganz. Der Rest steht als Liste in der README.
    Satz „In der Vorschau wird nichts verschickt“, nie ein Kürzel aus dem alten
    System. Rechtsseiten sagen, warum der Text noch fehlt.
 10. Jede Seite mit eigenem `<title>` und `<meta name="description">`.
+11. Bilder ohne `loading="lazy"` und ohne `decoding="async"`: `pdf-erzeugen.py` fotografiert die
+    ganze Seite ohne zu scrollen, dann fehlen solche Bilder im PDF (gesehen beim Entwurf
+    `jims-steakhouse`, 12.12.2026). Die Startseite bleibt trotzdem unter 1 MB, wenn die Bilder als
+    WebP in 800 und 1600 px vorliegen und `srcset` gesetzt ist.
 
 ## Prüfen
 
