@@ -1,0 +1,128 @@
+<!-- title: Wedding Cakes & Tastings | Bea Sweet Treats, Newburgh, IN -->
+<!-- description: Wedding cakes from Bea Sweet Treats in Newburgh, Indiana. Tastings in person or to go from $7.50, 18 cake flavors, 10 fillings and an online wedding inquiry. -->
+<section class="seitenkopf" aria-labelledby="titel">
+  <div class="wrap zwei mitte">
+    <div style="display:grid;gap:1.5rem">
+      <h1 id="titel">Wedding cakes, from tasting to the big day</h1>
+      <p class="lead">Book a tasting, choose up to four flavors and four fillings, and we'll design the cake with you.</p>
+      <div class="knoepfe">
+        <a class="knopf haupt" href="#anfrage">Start your wedding inquiry</a>
+        <a class="knopf" href="{{tel_link}}">{{icon_tel}} Call {{tel}}</a>
+      </div>
+    </div>
+    <figure class="bild-rahmen hoch">
+      {{bild hochzeit-vier-stoecke "Four-tier white wedding cake with blush flowers on a table with a rose-patterned tablecloth" "(min-width: 900px) 50vw, 100vw"}}
+    </figure>
+  </div>
+</section>
+
+<section class="abschnitt nebel" aria-labelledby="tasting-titel">
+  <div class="wrap zwei">
+    <div>
+      <h2 id="tasting-titel">Tastings that fit your schedule</h2>
+      <p class="lead" style="margin-top:1.25rem">Payment is required to book a tasting.</p>
+    </div>
+    <ul class="karte">
+      <li><div class="zeile"><span class="name">In person</span><span class="spur"></span><span class="preis">$15</span></div>
+        <p class="info">Tuesday to Thursday, during store hours.</p></li>
+      <li><div class="zeile"><span class="name">After hours, in person</span><span class="spur"></span><span class="preis">$18</span></div>
+        <p class="info">Tuesday to Thursday, after the store closes.</p></li>
+      <li><div class="zeile"><span class="name">To go</span><span class="spur"></span><span class="preis">$7.50</span></div>
+        <p class="info">Take your samples home, then talk it through with us on a scheduled phone call.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="sorten-titel">
+  <div class="wrap zwei">
+    <div>
+      <h2 id="sorten-titel">Flavors</h2>
+      <p style="margin-top:1rem">Choose four. More options on request.</p>
+      <ul class="sorten" style="margin-top:1rem">
+        <li>White</li><li>Amaretto</li><li>Confetti</li><li>Chocolate Chip</li><li>Butter</li><li>Marble</li><li>Chocolate</li><li>Red Velvet</li><li>Strawberry</li><li>Lemon</li><li>Banana</li><li>Carrot Cake</li><li>Cinnamon</li><li>Coconut</li><li>Almond Cake</li><li>GF White</li><li>GF Chocolate</li><li>GF Red Velvet</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Fillings</h2>
+      <p style="margin-top:1rem">Choose up to four.</p>
+      <ul class="sorten" style="margin-top:1rem">
+        <li>Raspberry</li><li>Strawberry</li><li>Lemon</li><li>Blackberry</li><li>Blueberry</li><li>Espresso</li><li>Caramel</li><li>Cookies N Cream</li><li>Peanut Butter</li><li>Fudge</li>
+      </ul>
+      <p class="klein" style="margin-top:1rem">More than four cake flavors or fillings is an additional charge. <span class="todo">Starting price per serving for wedding cakes?</span></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="streifen" style="margin-top:3.5rem">
+      {{bild hochzeit-beeren "Three-tier semi-naked wedding cake with dark red flowers and berries" "(min-width: 900px) 20vw, (min-width: 640px) 33vw, 50vw"}}
+      {{bild torte-schleife "Tall white cake wrapped with a large mauve satin bow" "(min-width: 900px) 20vw, (min-width: 640px) 33vw, 50vw"}}
+      {{bild hochzeit-ziegel "Two-tier wedding cake with white chocolate sails and autumn flowers in front of a brick wall" "(min-width: 900px) 20vw, (min-width: 640px) 33vw, 50vw"}}
+      {{bild hochzeit-gold "Two-tier white wedding cake with gold flakes and a white rose, next to a tray of brownies" "(min-width: 900px) 20vw, (min-width: 640px) 33vw, 50vw"}}
+      {{bild macaron-turm "Macaron tower with pink and white flowers" "(min-width: 900px) 20vw, (min-width: 640px) 33vw, 50vw"}}
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt nebel" id="anfrage" aria-labelledby="anfrage-titel">
+  <div class="wrap zwei breit-rechts">
+    <div>
+      <h2 id="anfrage-titel">Wedding inquiry</h2>
+      <p class="lead" style="margin-top:1.25rem">Tell us about your day. We'll get back to you as soon as possible.</p>
+      <p>Questions first? Call <a href="{{tel_link}}">{{tel}}</a> or email <a href="mailto:{{mail}}">{{mail}}</a>.</p>
+      <figure class="bild-rahmen hoch nur-breit" style="margin-top:2rem">
+        {{bild hochzeit-zitronen "Semi-naked wedding cake with blueberries, lemon slices and a couple's silhouette topper" "(min-width: 900px) 40vw, 100vw"}}
+      </figure>
+    </div>
+    <form class="formular" data-demo action="#" method="post" novalidate>
+      {{demo_satz}}
+      <div class="felder">
+        <div class="feld"><label for="w-name">Full name</label><input id="w-name" name="name" autocomplete="name"></div>
+        <div class="feld"><label for="w-tel">Phone</label><input id="w-tel" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="feld"><label for="w-mail">Email</label><input id="w-mail" name="email" type="email" autocomplete="email"></div>
+        <div class="feld"><label for="w-datum">Wedding date</label><input id="w-datum" name="date" type="date"></div>
+        <div class="feld"><label for="w-gaeste">Guest count</label><input id="w-gaeste" name="guests" inputmode="numeric"></div>
+        <div class="feld"><label for="w-ort">Location</label><input id="w-ort" name="location"></div>
+        <fieldset class="breit">
+          <legend>Choose 4 flavors</legend>
+          <div class="wahl">
+            <label><input type="checkbox" name="flavor" value="White"> White</label>
+            <label><input type="checkbox" name="flavor" value="Amaretto"> Amaretto</label>
+            <label><input type="checkbox" name="flavor" value="Confetti"> Confetti</label>
+            <label><input type="checkbox" name="flavor" value="Chocolate Chip"> Chocolate Chip</label>
+            <label><input type="checkbox" name="flavor" value="Butter"> Butter</label>
+            <label><input type="checkbox" name="flavor" value="Marble"> Marble</label>
+            <label><input type="checkbox" name="flavor" value="Chocolate"> Chocolate</label>
+            <label><input type="checkbox" name="flavor" value="Red Velvet"> Red Velvet</label>
+            <label><input type="checkbox" name="flavor" value="Strawberry"> Strawberry</label>
+            <label><input type="checkbox" name="flavor" value="Lemon"> Lemon</label>
+            <label><input type="checkbox" name="flavor" value="Banana"> Banana</label>
+            <label><input type="checkbox" name="flavor" value="Carrot Cake"> Carrot Cake</label>
+            <label><input type="checkbox" name="flavor" value="Cinnamon"> Cinnamon</label>
+            <label><input type="checkbox" name="flavor" value="Coconut"> Coconut</label>
+            <label><input type="checkbox" name="flavor" value="Almond Cake"> Almond Cake</label>
+            <label><input type="checkbox" name="flavor" value="GF White"> GF White</label>
+            <label><input type="checkbox" name="flavor" value="GF Chocolate"> GF Chocolate</label>
+            <label><input type="checkbox" name="flavor" value="GF Red Velvet"> GF Red Velvet</label>
+          </div>
+        </fieldset>
+        <fieldset class="breit">
+          <legend>Choose up to 4 fillings</legend>
+          <div class="wahl">
+            <label><input type="checkbox" name="filling" value="Raspberry"> Raspberry</label>
+            <label><input type="checkbox" name="filling" value="Strawberry"> Strawberry</label>
+            <label><input type="checkbox" name="filling" value="Lemon"> Lemon</label>
+            <label><input type="checkbox" name="filling" value="Blackberry"> Blackberry</label>
+            <label><input type="checkbox" name="filling" value="Blueberry"> Blueberry</label>
+            <label><input type="checkbox" name="filling" value="Espresso"> Espresso</label>
+            <label><input type="checkbox" name="filling" value="Caramel"> Caramel</label>
+            <label><input type="checkbox" name="filling" value="Cookies N Cream"> Cookies N Cream</label>
+            <label><input type="checkbox" name="filling" value="Peanut Butter"> Peanut Butter</label>
+            <label><input type="checkbox" name="filling" value="Fudge"> Fudge</label>
+          </div>
+        </fieldset>
+        <div class="feld breit"><label for="w-notiz">Notes</label><textarea id="w-notiz" name="notes"></textarea></div>
+      </div>
+      <div class="knoepfe"><button class="knopf haupt" type="submit">Send wedding inquiry</button></div>
+      <p class="meldung" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>

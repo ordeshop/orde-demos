@@ -1,0 +1,371 @@
+{
+ "brownies": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   1166
+  ]
+ },
+ "cookie-bars": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   1166
+  ]
+ },
+ "cupcakes-tafel": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "dad-desserts": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   1170
+  ]
+ },
+ "dad-schichten": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   1160
+  ]
+ },
+ "dad-tartes": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   1153
+  ]
+ },
+ "dad-vitrine": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   1152
+  ]
+ },
+ "deko-party": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   1519
+  ]
+ },
+ "hive-raum": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "hive-tafel": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "hochzeit-beeren": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "hochzeit-gold": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "hochzeit-orangen": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2880
+  ]
+ },
+ "hochzeit-rosen": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "hochzeit-vier-stoecke": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "hochzeit-ziegel": {
+  "breiten": [
+   800,
+   828
+  ],
+  "verhaeltnis": [
+   828,
+   828
+  ]
+ },
+ "hochzeit-zitronen": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "laden": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "logo": {
+  "breiten": [
+   588
+  ],
+  "verhaeltnis": [
+   588,
+   466
+  ]
+ },
+ "macaron-turm": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "macarons": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "tea-huete": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "tea-tafel": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "torte-blueten": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "torte-ganache-wirbel": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "torte-gemalt": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "torte-konfetti": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "torte-rosen-gold": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "torte-rot-drip": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1439
+  ]
+ },
+ "torte-schleife": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "torte-schoko": {
+  "breiten": [
+   800,
+   1179
+  ],
+  "verhaeltnis": [
+   1179,
+   1532
+  ]
+ },
+ "torte-vintage-blau": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "torte-weiss": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   2560
+  ]
+ },
+ "treat-box": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "vitrine-theke": {
+  "breiten": [
+   800,
+   1170
+  ],
+  "verhaeltnis": [
+   1170,
+   783
+  ]
+ },
+ "vitrine-torten": {
+  "breiten": [
+   800,
+   1440
+  ],
+  "verhaeltnis": [
+   1440,
+   1440
+  ]
+ },
+ "zimtschnecken": {
+  "breiten": [
+   800,
+   1600
+  ],
+  "verhaeltnis": [
+   1920,
+   1551
+  ]
+ }
+}

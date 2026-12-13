@@ -1,0 +1,42 @@
+<!-- title: Custom Order Inquiry | Bea Sweet Treats, Newburgh, IN -->
+<!-- description: Start a custom cake or treat order with Bea Sweet Treats in Newburgh, Indiana. Plan 3 to 4 weeks ahead; deposits book your date. For urgent orders, call (812) 454-7728. -->
+<section class="seitenkopf" aria-labelledby="titel">
+  <div class="wrap">
+    <h1 id="titel">Start a custom order</h1>
+    <p class="lead">Custom orders need 3 to 4 weeks. Send us the date, the number of guests and your idea, and we'll get back to you.</p>
+    <p>Need an answer right away? Please <a href="{{tel_link}}">call {{tel}}</a>. Inquiries sent Thursday to Monday may not be answered right away. For a wedding cake, use the <a href="weddings.html#anfrage">wedding inquiry</a>.</p>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="formular-titel">
+  <div class="wrap zwei breit-rechts">
+    <div class="kleben">
+      <h2 id="formular-titel">Before you send</h2>
+      <ul class="merkliste" style="margin-top:1.5rem">
+        <li>Deposits are required to book your order for good. Without a deposit, your date may not be guaranteed.</li>
+        <li>Pay the deposit in the store or by phone.</li>
+        <li>Deposits are non-refundable if you cancel, but you can use them toward another order within 30 days of the order date.</li>
+        <li>Need a cake within a day or two? Our <a href="cakes.html#signature">signature cakes</a> need only 24 to 48 hours.</li>
+      </ul>
+      <figure class="bild-rahmen quadrat" style="margin-top:2rem">
+        {{bild macarons "Macarons in pink, red and cream on a wooden board" "(min-width: 900px) 40vw, 100vw"}}
+      </figure>
+    </div>
+    <form class="formular" data-demo action="#" method="post" enctype="multipart/form-data" novalidate>
+      {{demo_satz}}
+      <div class="felder">
+        <div class="feld"><label for="c-name">Full name</label><input id="c-name" name="name" autocomplete="name"></div>
+        <div class="feld"><label for="c-tel">Phone</label><input id="c-tel" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="feld breit"><label for="c-mail">Email</label><input id="c-mail" name="email" type="email" autocomplete="email"></div>
+        <div class="feld"><label for="c-anlass">Date of your event</label><input id="c-anlass" name="event_date" type="date"></div>
+        <div class="feld"><label for="c-bis">Date the order is needed</label><input id="c-bis" name="needed" type="date"></div>
+        <div class="feld"><label for="c-personen">How many people to serve?</label><input id="c-personen" name="servings" inputmode="numeric"></div>
+        <div class="feld"><label for="c-sorte">Flavors</label><input id="c-sorte" name="flavors" placeholder="e.g. Red Velvet, Lemon"></div>
+        <div class="feld breit"><label for="c-idee">Any design ideas?</label><textarea id="c-idee" name="ideas"></textarea></div>
+        <div class="feld breit"><label for="c-datei">Upload design ideas (photos)</label><input id="c-datei" name="files" type="file" accept="image/*" multiple></div>
+      </div>
+      <div class="knoepfe"><button class="knopf haupt" type="submit">Send custom order inquiry</button></div>
+      <p class="meldung" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>

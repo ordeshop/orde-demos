@@ -1,0 +1,88 @@
+<!-- title: About & Contact | Bea Sweet Treats, Newburgh, IN -->
+<!-- description: Bea Sweet Treats is a mother-and-daughter bakery named after Grandma Bea. Visit us at 4111 Merchant Dr. in Newburgh, call (812) 454-7728 or email to order. -->
+<section class="seitenkopf" aria-labelledby="titel">
+  <div class="wrap zwei mitte">
+    <div style="display:grid;gap:1.5rem">
+      <h1 id="titel">A mother-and-daughter bakery</h1>
+      <p class="lead">Bea Sweet Treats is owned by Stephanie and her daughter Ashley, and named after Grandma Bea.</p>
+    </div>
+    <figure class="bild-rahmen quer">
+      {{bild vitrine-theke "The bakery case filled with cupcakes, bars and slices of cake" "(min-width: 900px) 50vw, 100vw"}}
+    </figure>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="geschichte-titel">
+  <div class="wrap zwei">
+    <div>
+      <h2 id="geschichte-titel">Our story</h2>
+      <figure class="bild-rahmen quer" style="margin-top:2rem">
+        {{bild laden "Inside the bakery: the counter, a white cabinet and a gray wall with hexagon shelves" "(min-width: 900px) 50vw, 100vw"}}
+      </figure>
+    </div>
+    <div>
+      <p>The bakery is named after Grandma Bea, who passed her love of baking and creating on to both of us. Stephanie spent many hours growing up in the kitchen, learning from Grandma Bea. The memories got even sweeter when Ashley came along and found the same love for baking as her great-grandma.</p>
+      <p>Ashley went on to Sullivan University, earning an associate degree in Baking and Pastry and a Personal Private Chef certification. On the school's Baking and Pastry competition team she won a silver medal for a chocolate showpiece. She has worked in fine dining restaurants, hotels and bakeries. Cake has always been her first love, and the skills she brought home now go into everything we bake.</p>
+      <p>Grandma Bea has since gone to be with the Lord, but her legacy is still very much alive. We hope to honor her life through Bea Sweet Treats, and to make your celebration a little more memorable.</p>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt nebel" id="kontakt" aria-labelledby="kontakt-titel">
+  <div class="wrap">
+    <div class="kopf-abschnitt">
+      <h2 id="kontakt-titel">Contact &amp; visit</h2>
+      <p class="lead">For orders, order status and questions, please call or email. Text messages aren't read.</p>
+    </div>
+    <div class="drei">
+      <div>
+        <h3>Call</h3>
+        <p style="margin-top:.75rem"><a class="knopf haupt" href="{{tel_link}}">{{icon_tel}} {{tel}}</a></p>
+        <p class="klein">Our phone is open for orders, order status and your questions.</p>
+      </div>
+      <div>
+        <h3>Email</h3>
+        <p style="margin-top:.75rem"><a href="mailto:{{mail}}">{{mail}}</a></p>
+        <p class="klein">For a custom cake, please use the <a href="order.html">custom order inquiry</a>.</p>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p style="margin-top:.75rem">{{strasse}}<br>{{ort}}</p>
+        <p><a class="knopf" href="{{route}}" rel="noopener">{{icon_route}} Get directions</a></p>
+      </div>
+    </div>
+    <div class="zwei" style="margin-top:3.5rem">
+      <div>
+        <h3>Store hours</h3>
+        {{status}}
+        {{zeiten}}
+        <p class="klein" style="margin-top:1rem"><span class="todo">Is there parking right at the store? A short line helps first-time visitors.</span></p>
+      </div>
+      <form class="formular" data-demo action="#" method="post" novalidate>
+        <h3>Ask us a question</h3>
+        {{demo_satz}}
+        <div class="felder">
+          <div class="feld"><label for="k-name">Name</label><input id="k-name" name="name" autocomplete="name"></div>
+          <div class="feld"><label for="k-mail">Email</label><input id="k-mail" name="email" type="email" autocomplete="email"></div>
+          <div class="feld breit"><label for="k-frage">Your question</label><textarea id="k-frage" name="question"></textarea></div>
+        </div>
+        <div class="knoepfe"><button class="knopf haupt" type="submit">Send question</button></div>
+        <p class="meldung" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt" aria-labelledby="bewertung-titel">
+  <div class="wrap zwei mitte">
+    <div>
+      <h2 id="bewertung-titel">Loved your treats?</h2>
+      <p class="lead" style="margin-top:1.25rem">A short review helps other families in Newburgh find us.</p>
+      <p><span class="todo">Link to your Google review page</span></p>
+      <p>Or follow along on <a href="{{facebook}}" rel="noopener">Facebook</a> and <a href="{{instagram}}" rel="noopener">Instagram</a>.</p>
+    </div>
+    <figure class="bild-rahmen quer">
+      {{bild hive-tafel "Tables set for a shower in The Hive, with flowers and greenery" "(min-width: 900px) 50vw, 100vw"}}
+    </figure>
+  </div>
+</section>
