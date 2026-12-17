@@ -19,8 +19,13 @@ Bilderordner. Kein Build, kein Framework.
 
 ## Showreels
 
-Sechs Seiten ohne Branche: `monolith/`, `spektrum/`, `lumen/`, `lichtfeld/`,
-`halvo/`, `forma/`. Sie zeigen, was technisch geht (WebGL, 3D, Simulationen) und erscheinen auf byorde.com
+Seiten ohne Branche: `monolith/`, `spektrum/`, `lumen/`, `lichtfeld/`,
+`halvo/`, `forma/`, `zwischenbild/`, `sog/`, `horizont/`, `material/`. Auf byorde.com stehen seit 16.12.2026 alle außer `monolith`
+(Arturs Wunsch; der Ordner bleibt). `zwischenbild`, `sog`, `horizont`, `material` kommen aus Artifacts vom Nov. 2026
+(Export als HTML, Filme mit `base64` herausgelöst nach `media/`, Schriften bleiben eingebettet). `horizont` muss die
+Credits für NASA/ESO zeigen (CC BY), die stehen im Abspann. `vorschau-erzeugen.py` öffnet Showreels seit 16.12.2026 über
+einen lokalen Server (unter file:// blieben Film-Texturen in WebGL schwarz); mit Google Chrome erzeugen
+(`PLAYWRIGHT_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`), Chromium kann kein MP4. Sie zeigen, was technisch geht (WebGL, 3D, Simulationen) und erscheinen auf byorde.com
 in einem eigenen Abschnitt (`SHOWREELS` in `orde-website/build.py`), nicht in
 `BRANCHEN`. Abweichend von den sechs Demos:
 

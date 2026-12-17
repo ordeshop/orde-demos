@@ -82,6 +82,16 @@ def main():
     os.makedirs(ZIEL, exist_ok=True)
     browser_pfad = os.environ.get("PLAYWRIGHT_CHROMIUM") or None
 
+    # Showreels laufen ueber einen kleinen lokalen Server statt file://: Unter file://
+    # gelten die Filme als fremde Herkunft, und WebGL darf sie nicht als Textur zeichnen
+    # (die Flaechen blieben schwarz, gefunden bei SOG und MATERIAL, 16.12.2026).
+    import threading, functools, http.server
+    class _Leise(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a): pass
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(_Leise, directory=os.path.abspath(".")))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    basis = "http://127.0.0.1:%d/" % server.server_address[1]
+
     with sync_playwright() as p:
         start = {"executable_path": browser_pfad} if browser_pfad else {}
         browser = p.chromium.launch(args=WEBGL_ARGS, **start)
@@ -99,7 +109,10 @@ def main():
                     viewport={"width": form["breite"], "height": form["hoehe"]},
                     device_scale_factor=form["faktor"],
                 )
-                seite.goto("file://" + seite_datei)
+                if ist_showreel(seite_datei):
+                    seite.goto(basis + os.path.relpath(seite_datei, os.path.abspath(".")).replace(os.sep, "/"))
+                else:
+                    seite.goto("file://" + seite_datei)
                 if ist_showreel(seite_datei):
                     # Videos laufen in Schleife, "networkidle" kaeme nie
                     seite.wait_for_load_state("load")

@@ -24,6 +24,10 @@ Dazu sechs **Showreels** ohne Branche, die zeigen, was im Browser technisch geht
 | `lichtfeld/` | Abstrakt: Raymarching, Chrom und Glas, Teilchen, Video in Schrift |
 | `halvo/` | Hütte unter dem Nordlicht, Foto per Tiefenkarte in 3D bewegt, ein Terminal baut die Website dazu |
 | `forma/` | Abstrakte Design-Welt: flüssiges Chrom, Glas, Kamerafahrt durch Ringe, Schrift unter der Maus, Video-Shader, Teilchen |
+| `zwischenbild/` | Motion Design live: ein Punkt läuft durch Squash & Stretch, Easing, Pfad-Morph, Trim Paths, Repeater, Stagger; keine Bilder, keine Videos (aus dem Artifact vom 20.11.2026, seit 16.12.2026 auf byorde.com) |
+| `sog/` | Tunnel aus sieben echten Nachtaufnahmen, Scrollen fliegt hindurch, Tempo verwischt das Bild (three.js, eigener Unschärfe-Shader) |
+| `horizont/` | Schwarzes Loch folgt dem Zeiger und biegt fünf echte Weltraumfilme (NASA, ESO; Credits im Abspann, CC BY Pflicht) |
+| `material/` | Ein Film wird zu Glas, Stoff, Kacheln und Schrift (three.js: Voronoi-Bruch, Verlet-Tuch, Kacheln, Zeichenatlas) |
 
 Gemeinsame Bibliotheken und Schriften liegen lokal in `demos/bibliothek/`
 (Lizenzen in `demos/bibliothek/LIZENZEN.md`).
