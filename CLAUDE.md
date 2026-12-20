@@ -48,6 +48,12 @@ in einem eigenen Abschnitt (`SHOWREELS` in `orde-website/build.py`), nicht in
 - **Vorschaubilder:** `<html data-showreel>` sorgt dafür, dass
   `vorschau-erzeugen.py` die Animation laufen lässt, 3D in Software rechnet und
   erst nach dem Vorspann fotografiert. Die fps-Anzeige wird dabei ausgeblendet.
+- **Scroll-Videos (seit 20.12.2026, Arturs Wunsch):** In den Showreel-Karten auf byorde.com läuft
+  statt des Standbilds ein 16-Sekunden-Video, in dem jemand durch die Seite scrollt und die Maus
+  bewegt (`vorschau/<name>.mp4`, `<name>-en.mp4`, 880 px breit, ohne Ton, 0,5 bis 2 MB). Erzeugt mit
+  `NODE_PATH="$(npm root -g)" node aufnahme-erzeugen.js <name>` (Google Chrome mit Grafikkarte, ffmpeg).
+  Das Skript gibt der Seite eine eigene Uhr, damit trotz langsamer Aufnahme alles in Echtzeit wirkt.
+  Ändert sich ein Showreel, Video neu aufnehmen. `monolith` bekommt keins (nicht auf byorde.com).
 - **Gewicht:** `monolith` bringt 11,9 MB Full-HD-Video mit (lädt erst beim
   Hinscrollen), `halvo` 12 MB (das Drohnenvideo lädt erst bei Szene 5), die anderen
   0,1 bis 6,3 MB (`forma` 2,1 MB, die Videos laden erst kurz vor der Galerie).
@@ -107,6 +113,8 @@ den alten Stand:
 python3 vorschau-erzeugen.py cafe      # nur diese
 python3 vorschau-erzeugen.py           # alle Demos und Showreels
 ```
+
+Bei einem Showreel zusätzlich das Scroll-Video: `NODE_PATH="$(npm root -g)" node aufnahme-erzeugen.js <name>`.
 
 Braucht `playwright` und `pillow`. Liegt Chromium schon irgendwo, kann der
 Pfad über `PLAYWRIGHT_CHROMIUM` gesetzt werden.
